@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhamKhanhVy – CV của bạn qua góc nhìn nhà tuyển dụng</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7c3aed'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Smooth Scroll -->
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-gray-100">
+
+  <!-- NAVBAR -->
+  <nav class="fixed w-full z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur shadow">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-primary">PhamKhanhVy</h1>
+      <ul class="hidden md:flex space-x-6 font-medium">
+        <li><a href="#hero" class="hover:text-primary">Trang chủ</a></li>
+        <li><a href="#services" class="hover:text-primary">Dịch vụ</a></li>
+        <li><a href="#gallery" class="hover:text-primary">Tính năng</a></li>
+        <li><a href="#contact" class="hover:text-primary">Liên hệ</a></li>
+      </ul>
+      <button onclick="document.documentElement.classList.toggle('dark')" class="px-4 py-2 rounded-lg bg-primary text-white">Dark Mode</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="min-h-screen flex items-center justify-center pt-24">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">CV của bạn<br><span class="text-primary">qua góc nhìn nhà tuyển dụng</span></h2>
+        <p class="mt-6 text-lg opacity-90">
+          Tải CV – Nhận xét chi tiết – So sánh với yêu cầu tuyển dụng – Chấm điểm – Gợi ý cải thiện – Luyện phỏng vấn.
+        </p>
+        <div class="mt-8 flex gap-4">
+          <a href="#services" class="px-6 py-3 bg-primary text-white rounded-xl shadow hover:scale-105 transition">Bắt đầu đánh giá CV</a>
+          <a href="#contact" class="px-6 py-3 border border-primary text-primary rounded-xl hover:bg-primary hover:text-white transition">Tư vấn thêm</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 bg-primary/30 blur-3xl rounded-full"></div>
+        <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4" class="relative rounded-2xl shadow-xl" alt="CV Review" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-16">Dịch vụ chính</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-white dark:bg-gray-900 shadow hover:scale-105 transition">
+          <h4 class="text-xl font-semibold mb-4">📄 Nhận xét CV chuyên sâu</h4>
+          <p>Đóng vai nhà tuyển dụng, phân tích điểm mạnh – điểm yếu CV theo từng ngành nghề.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-white dark:bg-gray-900 shadow hover:scale-105 transition">
+          <h4 class="text-xl font-semibold mb-4">🎯 So khớp JD & Key Word</h4>
+          <p>Đọc kỹ mô tả tuyển dụng, trích xuất key word và so sánh độ phù hợp với CV.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-white dark:bg-gray-900 shadow hover:scale-105 transition">
+          <h4 class="text-xl font-semibold mb-4">💬 Luyện phỏng vấn</h4>
+          <p>Đưa ra câu hỏi phỏng vấn thực tế và hướng dẫn cách trả lời hiệu quả.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY / FEATURES -->
+  <section id="gallery" class="py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-16">Tính năng nổi bật</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="rounded-xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df" alt="AI Analysis" />
+        </div>
+        <div class="rounded-xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Interview" />
+        </div>
+        <div class="rounded-xl overflow-hidden shadow">
+          <img src="https://images.unsplash.com/photo-1507209696998-3c532be9b2b5" alt="Career Growth" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-24 bg-gray-50 dark:bg-gray-800">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">Liên hệ & Nhận tư vấn</h3>
+      <p class="mb-10">Để lại thông tin để được tư vấn lộ trình CV & nghề nghiệp phù hợp nhất.</p>
+      <form class="grid gap-6">
+        <input type="text" placeholder="Họ và tên" class="p-4 rounded-xl bg-white dark:bg-gray-900" />
+        <input type="email" placeholder="Email" class="p-4 rounded-xl bg-white dark:bg-gray-900" />
+        <textarea rows="4" placeholder="Nhu cầu của bạn" class="p-4 rounded-xl bg-white dark:bg-gray-900"></textarea>
+        <button class="px-6 py-4 bg-primary text-white rounded-xl font-semibold hover:scale-105 transition">Gửi yêu cầu</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-6 text-center opacity-70">
+    © 2025 PhamKhanhVy – CV của bạn qua góc nhìn nhà tuyển dụng
+  </footer>
+
+</body>
+</html>
